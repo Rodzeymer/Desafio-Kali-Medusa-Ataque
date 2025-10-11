@@ -1,19 +1,12 @@
 # Desafio-Kali-Medusa-Ataque
 Exemplo de implementação para ataque teórico para o Bootcamp DIO-SANTANDER Cibersegurança 2025
-![1 Kali e Metasploitable2 rodando](1 Kali e Metasploitable2 rodando.png)
-![2 Kali acessando o Metasploitable2](2 Kali acessando o Metasploitable2.png)
-![3 Kali nmap o Metasploitable2](3 Kali nmap o Metasploitable2.png)
-![4 Kali acessando ftp falhando](4 Kali acessando ftp falhando.png)
-![5 Kali criando lista com 30+ nomes de users]( Kali criando lista com 30+ nomes de users.png)
-![6 Kali criando lista com 30+ senhas](6 Kali criando lista com 30+ senhas.png)
-![7 Kali preparando brute force](7 Kali preparando brute force.png)
-![8 Kali brute force bem sucedido](8 Kali brute force bem sucedido.png)
-![9 Kali acessando o ftp com sucesso](9 Kali acessando o ftp com sucesso.png)
-![10 acesso negado ao DVWA](10 acesso negado ao DVWA.png)
-![11 Preparando ataque Medusa](11 Preparando ataque Medusa.png)
-![12 Atacando com Medusa](12 Atacando com Medusa.png)
-![13 Preparando a enumeração de usuários](13 Preparando a enumeração de usuários.png)
-![14 Saída da enumeração](14 Saída da enumeração.png)
-![15 Criando listas para o password spraying](15 Criando listas para o password sprayin.png)
-![16 Ataque bem sucedido](16 Ataque bem sucedido.png)
-![17 Usando o acesso obtido](17 Usando o acesso obtido.png)
+Tudo começa com a configuração do ambiente de testes, usando a Oracle Virtual Machine para usar sistemas limpos e seguros para os testes.
+Usando a Oracle VM usamos a distro do Kali-Linux e o Metasploitable 2, o primeiro é uma "suite" de ferramentas para exploração e hacking de redes e sistemas e o segundo é um ambiente de testes com vulnerabilidades propositalmente criadas para testar e aprender as habilidades de hack e estudar como atacar e como se proteger de vulnerabilidades e ataques cibernéticos.
+
+Primeiro podemos mapear na rede e nos sistemas as vulnerabilidades possíveis, seus endereços e portas abertas a acesso externo, com os caminho mapeados podemos usar recursos como medusa para testar listas de usuários e senhas até encontrar a combinação correta, conhecido como Brute Force. Usos de engenharia social auxiliam a reduzir o tamanho das listas, tornando os ataques mais rápidos e efetivos,
+
+Com o acesso bem sucedido, o uso do ftp e de equipamentos da mesma rede, que é usado para trafegar pela rede LAN, por exemplo, e acessar outros terminais vulneráveis, chamado de movimento lateral.
+
+Formulários podem possuir vulnerabilidades, com o uso do Medusa e Brute Force, podem ser portas de acesso vulneráveis, se não forem construídos com encapsulamento e acessos restritos.
+
+Usando o medusa é possível fazer enumeração dos acessos possíveis na rede e um ataque de password spraying é possível, sendo menos detectável que um brute force padrão e mais eficiente para encontrar usuários de senha fraca.
